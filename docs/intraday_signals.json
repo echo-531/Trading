@@ -1,23 +1,11 @@
 {
-  "generated_at": "2026-12-03T20:13:33.203402+00:00",
+  "generated_at": "2026-12-03T20:19:08.471945+00:00",
   "next_scan_at": "2026-12-03T21:00:00+00:00",
   "interval": "1h",
   "lookback_bars": 3,
   "stats": {
     "total_scanned": 78,
-    "buy_signals": 1
+    "buy_signals": 0
   },
-  "buy_signals": [
-    {
-      "ticker": "MSFT",
-      "group": "MEGA7",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-03 19:30 UTC",
-      "bars_ago": 0,
-      "close": 467.59,
-      "DIFF": -4.996373,
-      "DEA": -4.84983,
-      "MACD": -0.293086
-    }
-  ]
+  "buy_signals": []
 }
