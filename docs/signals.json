@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:40:27.326081+00:00",
+  "generated_at": "2026-12-04T09:46:18.835469+00:00",
   "lookback": {
     "1d": 3,
     "1wk": 3,
@@ -7,7 +7,7 @@
   },
   "stats": {
     "total_scanned": 1501,
-    "buy_signals": 61
+    "buy_signals": 65
   },
   "buy_signals": [
     {
@@ -18,10 +18,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-11-30",
       "bars_ago": 0,
-      "close": 35.57,
-      "DIFF": -0.474028,
-      "DEA": -0.382971,
-      "MACD": -0.182115
+      "close": 36.07,
+      "DIFF": -0.434142,
+      "DEA": -0.374993,
+      "MACD": -0.118297
     },
     {
       "ticker": "AVAV",
@@ -31,10 +31,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-11-30",
       "bars_ago": 0,
-      "close": 109.72,
-      "DIFF": -22.366099,
-      "DEA": -20.660569,
-      "MACD": -3.41106
+      "close": 108.66,
+      "DIFF": -22.450657,
+      "DEA": -20.67748,
+      "MACD": -3.546353
     },
     {
       "ticker": "CAVA",
@@ -44,10 +44,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-11-30",
       "bars_ago": 0,
-      "close": 61.69,
-      "DIFF": -4.28573,
-      "DEA": -4.833819,
-      "MACD": 1.096177
+      "close": 61.97,
+      "DIFF": -4.263394,
+      "DEA": -4.829352,
+      "MACD": 1.131916
     },
     {
       "ticker": "CEG",
@@ -57,10 +57,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-11-30",
       "bars_ago": 0,
-      "close": 266.36,
-      "DIFF": -7.393777,
-      "DEA": -6.777304,
-      "MACD": -1.232946
+      "close": 263.5,
+      "DIFF": -7.621924,
+      "DEA": -6.822933,
+      "MACD": -1.597982
     },
     {
       "ticker": "DCI",
@@ -70,10 +70,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-11-30",
       "bars_ago": 0,
-      "close": 92.18,
-      "DIFF": -0.753184,
-      "DEA": -0.663937,
-      "MACD": -0.178495
+      "close": 92.15,
+      "DIFF": -0.755577,
+      "DEA": -0.664415,
+      "MACD": -0.182324
     },
     {
       "ticker": "DVA",
@@ -83,10 +83,10 @@
       "timeframe": "daily",
       "signal_date": "2026-12-03",
       "bars_ago": 0,
-      "close": 161.16,
-      "DIFF": -5.722328,
-      "DEA": -5.241958,
-      "MACD": -0.960741
+      "close": 162.8,
+      "DIFF": -5.591502,
+      "DEA": -5.215792,
+      "MACD": -0.751419
     },
     {
       "ticker": "EMN",
@@ -96,10 +96,10 @@
       "timeframe": "daily",
       "signal_date": "2026-12-03",
       "bars_ago": 0,
-      "close": 60.95,
-      "DIFF": -1.147692,
-      "DEA": -1.021982,
-      "MACD": -0.25142
+      "close": 61.43,
+      "DIFF": -1.109402,
+      "DEA": -1.014324,
+      "MACD": -0.190155
     },
     {
       "ticker": "FUN",
@@ -109,10 +109,23 @@
       "timeframe": "monthly",
       "signal_date": "2026-12-01",
       "bars_ago": 0,
-      "close": 11.82,
-      "DIFF": -6.464352,
-      "DEA": -6.143449,
-      "MACD": -0.641806
+      "close": 11.81,
+      "DIFF": -6.46515,
+      "DEA": -6.143609,
+      "MACD": -0.643082
+    },
+    {
+      "ticker": "GL",
+      "market": "US",
+      "sector": "Financials",
+      "industry": "Insurance - Life",
+      "timeframe": "daily",
+      "signal_date": "2026-12-03",
+      "bars_ago": 0,
+      "close": 154.05,
+      "DIFF": -2.407514,
+      "DEA": -2.347509,
+      "MACD": -0.120009
     },
     {
       "ticker": "HUBG",
@@ -122,10 +135,10 @@
       "timeframe": "daily",
       "signal_date": "2026-12-03",
       "bars_ago": 0,
-      "close": 22.275,
-      "DIFF": -1.205378,
-      "DEA": -1.222721,
-      "MACD": 0.034687
+      "close": 22.94,
+      "DIFF": -1.152329,
+      "DEA": -1.212112,
+      "MACD": 0.119565
     },
     {
       "ticker": "JBGS",
@@ -135,10 +148,10 @@
       "timeframe": "monthly",
       "signal_date": "2026-12-01",
       "bars_ago": 0,
-      "close": 12.72,
-      "DIFF": -1.043514,
-      "DEA": -0.664,
-      "MACD": -0.759027
+      "close": 12.76,
+      "DIFF": -1.040323,
+      "DEA": -0.663362,
+      "MACD": -0.753922
     },
     {
       "ticker": "KNF",
@@ -148,10 +161,10 @@
       "timeframe": "daily",
       "signal_date": "2026-12-03",
       "bars_ago": 0,
-      "close": 53.76,
-      "DIFF": -0.571135,
-      "DEA": -0.559071,
-      "MACD": -0.024129
+      "close": 53.58,
+      "DIFF": -0.585494,
+      "DEA": -0.561943,
+      "MACD": -0.047103
     },
     {
       "ticker": "KTOS",
@@ -161,10 +174,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-11-30",
       "bars_ago": 0,
-      "close": 32.725,
-      "DIFF": -7.908026,
-      "DEA": -7.223627,
-      "MACD": -1.3688
+      "close": 32.15,
+      "DIFF": -7.953895,
+      "DEA": -7.2328,
+      "MACD": -1.44219
     },
     {
       "ticker": "MOS",
@@ -174,10 +187,23 @@
       "timeframe": "monthly",
       "signal_date": "2026-12-01",
       "bars_ago": 0,
-      "close": 21.475,
-      "DIFF": -2.40362,
-      "DEA": -2.103977,
-      "MACD": -0.599285
+      "close": 21.88,
+      "DIFF": -2.371312,
+      "DEA": -2.097516,
+      "MACD": -0.547593
+    },
+    {
+      "ticker": "NHI",
+      "market": "US",
+      "sector": "Real Estate",
+      "industry": "REIT - Healthcare Facilities",
+      "timeframe": "daily",
+      "signal_date": "2026-12-03",
+      "bars_ago": 0,
+      "close": 61.66,
+      "DIFF": -1.490421,
+      "DEA": -1.340524,
+      "MACD": -0.299795
     },
     {
       "ticker": "NKE",
@@ -187,10 +213,23 @@
       "timeframe": "daily",
       "signal_date": "2026-12-03",
       "bars_ago": 0,
-      "close": 35.93,
-      "DIFF": -0.409893,
-      "DEA": -0.392324,
-      "MACD": -0.035137
+      "close": 36.07,
+      "DIFF": -0.398725,
+      "DEA": -0.390091,
+      "MACD": -0.017268
+    },
+    {
+      "ticker": "RRR",
+      "market": "US",
+      "sector": "Consumer Discretionary",
+      "industry": "Resorts & Casinos",
+      "timeframe": "daily",
+      "signal_date": "2026-12-03",
+      "bars_ago": 0,
+      "close": 45.56,
+      "DIFF": -1.290342,
+      "DEA": -1.061669,
+      "MACD": -0.457345
     },
     {
       "ticker": "SRE",
@@ -200,10 +239,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-11-30",
       "bars_ago": 0,
-      "close": 80.845,
-      "DIFF": -2.371204,
-      "DEA": -2.247456,
-      "MACD": -0.247497
+      "close": 81.81,
+      "DIFF": -2.294224,
+      "DEA": -2.23206,
+      "MACD": -0.124329
     },
     {
       "ticker": "TDS",
@@ -213,10 +252,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-11-30",
       "bars_ago": 0,
-      "close": 34.56,
-      "DIFF": -1.593794,
-      "DEA": -1.622067,
-      "MACD": 0.056548
+      "close": 34.32,
+      "DIFF": -1.612939,
+      "DEA": -1.625896,
+      "MACD": 0.025915
     },
     {
       "ticker": "USLM",
@@ -226,10 +265,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-11-30",
       "bars_ago": 0,
-      "close": 110.88,
-      "DIFF": -1.728585,
-      "DEA": -1.366855,
-      "MACD": -0.723461
+      "close": 113.16,
+      "DIFF": -1.546705,
+      "DEA": -1.330479,
+      "MACD": -0.432451
     },
     {
       "ticker": "VC",
@@ -239,10 +278,10 @@
       "timeframe": "monthly",
       "signal_date": "2026-12-01",
       "bars_ago": 0,
-      "close": 89.65,
-      "DIFF": -4.454872,
-      "DEA": -3.070421,
-      "MACD": -2.768901
+      "close": 91.74,
+      "DIFF": -4.288149,
+      "DEA": -3.037077,
+      "MACD": -2.502144
     },
     {
       "ticker": "XYL",
@@ -252,10 +291,23 @@
       "timeframe": "weekly",
       "signal_date": "2026-11-30",
       "bars_ago": 0,
-      "close": 99.59,
-      "DIFF": -5.713688,
-      "DEA": -5.415617,
-      "MACD": -0.596142
+      "close": 100.12,
+      "DIFF": -5.671409,
+      "DEA": -5.407161,
+      "MACD": -0.528495
+    },
+    {
+      "ticker": "YETI",
+      "market": "US",
+      "sector": "Consumer Discretionary",
+      "industry": "Leisure",
+      "timeframe": "daily",
+      "signal_date": "2026-12-03",
+      "bars_ago": 0,
+      "close": 36.83,
+      "DIFF": -1.563571,
+      "DEA": -1.356561,
+      "MACD": -0.41402
     },
     {
       "ticker": "AGCO",
@@ -488,7 +540,7 @@
       "bars_ago": 1,
       "close": 50.29,
       "DIFF": -1.840521,
-      "DEA": -1.986294,
+      "DEA": -1.986293,
       "MACD": 0.291545
     },
     {
@@ -499,10 +551,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-11-23",
       "bars_ago": 1,
-      "close": 30.32,
-      "DIFF": -1.570939,
-      "DEA": -1.450206,
-      "MACD": -0.241466
+      "close": 30.0246,
+      "DIFF": -1.555633,
+      "DEA": -1.436076,
+      "MACD": -0.239113
     },
     {
       "ticker": "MAA",
