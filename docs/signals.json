@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T09:19:21.374874+00:00",
+  "generated_at": "2026-12-14T09:49:11.940418+00:00",
   "lookback": {
     "1d": 3,
     "1wk": 3,
@@ -7,9 +7,22 @@
   },
   "stats": {
     "total_scanned": 1502,
-    "buy_signals": 58
+    "buy_signals": 44
   },
   "buy_signals": [
+    {
+      "ticker": "AAL",
+      "market": "US",
+      "sector": "Industrials",
+      "industry": "Airlines",
+      "timeframe": "daily",
+      "signal_date": "2026-12-11",
+      "bars_ago": 0,
+      "close": 12.92,
+      "DIFF": -0.207102,
+      "DEA": -0.18771,
+      "MACD": -0.038782
+    },
     {
       "ticker": "BKNG",
       "market": "US",
@@ -18,36 +31,23 @@
       "timeframe": "weekly",
       "signal_date": "2026-12-07",
       "bars_ago": 0,
-      "close": 155.42,
-      "DIFF": -8.410824,
-      "DEA": -6.800701,
-      "MACD": -3.220247
+      "close": 155.47,
+      "DIFF": -8.349177,
+      "DEA": -6.774189,
+      "MACD": -3.149976
     },
     {
-      "ticker": "DMC",
-      "market": "US",
-      "sector": "Consumer Staples",
-      "industry": "Farm Products",
-      "timeframe": "weekly",
-      "signal_date": "2026-12-07",
-      "bars_ago": 0,
-      "close": 26.28,
-      "DIFF": -1.780121,
-      "DEA": -1.575645,
-      "MACD": -0.408952
-    },
-    {
-      "ticker": "FUN",
+      "ticker": "DAN",
       "market": "US",
       "sector": "Consumer Discretionary",
-      "industry": "Leisure",
-      "timeframe": "monthly",
-      "signal_date": "2026-12-01",
+      "industry": "Auto Parts",
+      "timeframe": "daily",
+      "signal_date": "2026-12-11",
       "bars_ago": 0,
-      "close": 11.01,
-      "DIFF": -6.528968,
-      "DEA": -6.156372,
-      "MACD": -0.745191
+      "close": 20.12,
+      "DIFF": -1.329574,
+      "DEA": -1.227593,
+      "MACD": -0.203963
     },
     {
       "ticker": "GLPI",
@@ -55,51 +55,12 @@
       "sector": "Real Estate",
       "industry": "REIT - Specialty",
       "timeframe": "daily",
-      "signal_date": "2026-12-09",
+      "signal_date": "2026-12-11",
       "bars_ago": 0,
-      "close": 37.08,
-      "DIFF": -0.367449,
-      "DEA": -0.308019,
-      "MACD": -0.11886
-    },
-    {
-      "ticker": "GRBK",
-      "market": "US",
-      "sector": "Consumer Discretionary",
-      "industry": "Residential Construction",
-      "timeframe": "daily",
-      "signal_date": "2026-12-09",
-      "bars_ago": 0,
-      "close": 55.6,
-      "DIFF": -2.004589,
-      "DEA": -1.74136,
-      "MACD": -0.526459
-    },
-    {
-      "ticker": "JBGS",
-      "market": "US",
-      "sector": "Real Estate",
-      "industry": "REIT - Diversified",
-      "timeframe": "monthly",
-      "signal_date": "2026-12-01",
-      "bars_ago": 0,
-      "close": 12.71,
-      "DIFF": -1.044311,
-      "DEA": -0.66416,
-      "MACD": -0.760303
-    },
-    {
-      "ticker": "KRMN",
-      "market": "US",
-      "sector": "Industrials",
-      "industry": "Aerospace & Defense",
-      "timeframe": "daily",
-      "signal_date": "2026-12-09",
-      "bars_ago": 0,
-      "close": 34.08,
-      "DIFF": -1.425045,
-      "DEA": -1.505704,
-      "MACD": 0.161318
+      "close": 36.93,
+      "DIFF": -0.37075,
+      "DEA": -0.334063,
+      "MACD": -0.073373
     },
     {
       "ticker": "KTOS",
@@ -109,36 +70,23 @@
       "timeframe": "weekly",
       "signal_date": "2026-12-07",
       "bars_ago": 0,
-      "close": 32.76,
-      "DIFF": -7.819635,
-      "DEA": -7.366249,
-      "MACD": -0.906772
+      "close": 32.41,
+      "DIFF": -7.847555,
+      "DEA": -7.371833,
+      "MACD": -0.951444
     },
     {
-      "ticker": "MMI",
+      "ticker": "LMAT",
       "market": "US",
-      "sector": "Real Estate",
-      "industry": "Real Estate Services",
+      "sector": "Health Care",
+      "industry": "Medical Instruments & Supplies",
       "timeframe": "daily",
-      "signal_date": "2026-12-09",
+      "signal_date": "2026-12-11",
       "bars_ago": 0,
-      "close": 22.61,
-      "DIFF": -1.155573,
-      "DEA": -1.162675,
-      "MACD": 0.014204
-    },
-    {
-      "ticker": "MOS",
-      "market": "US",
-      "sector": "Materials",
-      "industry": "Agricultural Inputs",
-      "timeframe": "monthly",
-      "signal_date": "2026-12-01",
-      "bars_ago": 0,
-      "close": 21.07,
-      "DIFF": -2.394535,
-      "DEA": -2.085839,
-      "MACD": -0.617391
+      "close": 74.43,
+      "DIFF": -1.828976,
+      "DEA": -1.90691,
+      "MACD": 0.155868
     },
     {
       "ticker": "NFLX",
@@ -148,75 +96,23 @@
       "timeframe": "weekly",
       "signal_date": "2026-12-07",
       "bars_ago": 0,
-      "close": 59.94,
-      "DIFF": -6.33125,
-      "DEA": -5.871879,
-      "MACD": -0.918742
+      "close": 61.89,
+      "DIFF": -6.175695,
+      "DEA": -5.840768,
+      "MACD": -0.669853
     },
     {
-      "ticker": "NKE",
+      "ticker": "SAH",
       "market": "US",
       "sector": "Consumer Discretionary",
-      "industry": "Footwear & Accessories",
+      "industry": "Auto & Truck Dealerships",
       "timeframe": "daily",
-      "signal_date": "2026-12-09",
+      "signal_date": "2026-12-11",
       "bars_ago": 0,
-      "close": 35.25,
-      "DIFF": -0.540441,
-      "DEA": -0.476562,
-      "MACD": -0.127759
-    },
-    {
-      "ticker": "NXT",
-      "market": "US",
-      "sector": "Industrials",
-      "industry": "Solar",
-      "timeframe": "daily",
-      "signal_date": "2026-12-09",
-      "bars_ago": 0,
-      "close": 72.5,
-      "DIFF": -3.687506,
-      "DEA": -3.45525,
-      "MACD": -0.464513
-    },
-    {
-      "ticker": "SFM",
-      "market": "US",
-      "sector": "Consumer Staples",
-      "industry": "Grocery Stores",
-      "timeframe": "weekly",
-      "signal_date": "2026-12-07",
-      "bars_ago": 0,
-      "close": 51.69,
-      "DIFF": -8.366335,
-      "DEA": -7.18006,
-      "MACD": -2.37255
-    },
-    {
-      "ticker": "VC",
-      "market": "US",
-      "sector": "Consumer Discretionary",
-      "industry": "Auto Parts",
-      "timeframe": "monthly",
-      "signal_date": "2026-12-01",
-      "bars_ago": 0,
-      "close": 90.53,
-      "DIFF": -4.384673,
-      "DEA": -3.056382,
-      "MACD": -2.656582
-    },
-    {
-      "ticker": "ADBE",
-      "market": "US",
-      "sector": "Information Technology",
-      "industry": "Software - Application",
-      "timeframe": "daily",
-      "signal_date": "2026-12-08",
-      "bars_ago": 1,
-      "close": 220.58,
-      "DIFF": -6.569359,
-      "DEA": -5.867896,
-      "MACD": -1.402926
+      "close": 57.72,
+      "DIFF": -1.528963,
+      "DEA": -1.450737,
+      "MACD": -0.156452
     },
     {
       "ticker": "AORT",
@@ -271,19 +167,6 @@
       "MACD": 0.866434
     },
     {
-      "ticker": "CDP",
-      "market": "US",
-      "sector": "Real Estate",
-      "industry": "REIT - Office",
-      "timeframe": "daily",
-      "signal_date": "2026-12-08",
-      "bars_ago": 1,
-      "close": 31.2,
-      "DIFF": -0.629631,
-      "DEA": -0.547318,
-      "MACD": -0.164627
-    },
-    {
       "ticker": "CHTR",
       "market": "US",
       "sector": "Communication",
@@ -308,19 +191,6 @@
       "DIFF": -2.193898,
       "DEA": -2.135252,
       "MACD": -0.117292
-    },
-    {
-      "ticker": "CRM",
-      "market": "US",
-      "sector": "Information Technology",
-      "industry": "Software - Application",
-      "timeframe": "daily",
-      "signal_date": "2026-12-08",
-      "bars_ago": 1,
-      "close": 183.38,
-      "DIFF": -10.518157,
-      "DEA": -10.301401,
-      "MACD": -0.433512
     },
     {
       "ticker": "DCI",
@@ -349,58 +219,6 @@
       "MACD": -0.808204
     },
     {
-      "ticker": "LZB",
-      "market": "US",
-      "sector": "Consumer Discretionary",
-      "industry": "Furnishings, Fixtures & Appliances",
-      "timeframe": "daily",
-      "signal_date": "2026-12-08",
-      "bars_ago": 1,
-      "close": 28.29,
-      "DIFF": -0.803884,
-      "DEA": -0.536336,
-      "MACD": -0.535096
-    },
-    {
-      "ticker": "MLKN",
-      "market": "US",
-      "sector": "Industrials",
-      "industry": "Furnishings, Fixtures & Appliances",
-      "timeframe": "daily",
-      "signal_date": "2026-12-08",
-      "bars_ago": 1,
-      "close": 19.55,
-      "DIFF": -0.448573,
-      "DEA": -0.354694,
-      "MACD": -0.187758
-    },
-    {
-      "ticker": "NVST",
-      "market": "US",
-      "sector": "Health Care",
-      "industry": "Medical Instruments & Supplies",
-      "timeframe": "daily",
-      "signal_date": "2026-12-08",
-      "bars_ago": 1,
-      "close": 24.04,
-      "DIFF": -0.161189,
-      "DEA": -0.095185,
-      "MACD": -0.132007
-    },
-    {
-      "ticker": "PRGS",
-      "market": "US",
-      "sector": "Information Technology",
-      "industry": "Software - Infrastructure",
-      "timeframe": "daily",
-      "signal_date": "2026-12-08",
-      "bars_ago": 1,
-      "close": 38.85,
-      "DIFF": -1.294707,
-      "DEA": -0.913266,
-      "MACD": -0.762882
-    },
-    {
       "ticker": "PRKS",
       "market": "US",
       "sector": "Consumer Discretionary",
@@ -414,19 +232,6 @@
       "MACD": -0.469959
     },
     {
-      "ticker": "RRR",
-      "market": "US",
-      "sector": "Consumer Discretionary",
-      "industry": "Resorts & Casinos",
-      "timeframe": "daily",
-      "signal_date": "2026-12-08",
-      "bars_ago": 1,
-      "close": 46.68,
-      "DIFF": -1.124102,
-      "DEA": -1.133872,
-      "MACD": 0.01954
-    },
-    {
       "ticker": "SRE",
       "market": "US",
       "sector": "Utilities",
@@ -434,10 +239,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-11-30",
       "bars_ago": 1,
-      "close": 81.83,
-      "DIFF": -2.292629,
-      "DEA": -2.231741,
-      "MACD": -0.121776
+      "close": 81.1748,
+      "DIFF": -2.274273,
+      "DEA": -2.213872,
+      "MACD": -0.120801
     },
     {
       "ticker": "TDS",
@@ -479,19 +284,6 @@
       "MACD": -0.496586
     },
     {
-      "ticker": "YETI",
-      "market": "US",
-      "sector": "Consumer Discretionary",
-      "industry": "Leisure",
-      "timeframe": "daily",
-      "signal_date": "2026-12-08",
-      "bars_ago": 1,
-      "close": 36.75,
-      "DIFF": -1.472054,
-      "DEA": -1.426777,
-      "MACD": -0.090552
-    },
-    {
       "ticker": "AGCO",
       "market": "US",
       "sector": "Industrials",
@@ -513,7 +305,7 @@
       "signal_date": "2026-11-23",
       "bars_ago": 2,
       "close": 145.46,
-      "DIFF": -8.008194,
+      "DIFF": -8.008195,
       "DEA": -5.926505,
       "MACD": -4.163379
     },
@@ -609,19 +401,6 @@
       "MACD": -0.008331
     },
     {
-      "ticker": "DFH",
-      "market": "US",
-      "sector": "Consumer Discretionary",
-      "industry": "Residential Construction",
-      "timeframe": "weekly",
-      "signal_date": "2026-11-23",
-      "bars_ago": 2,
-      "close": 11.76,
-      "DIFF": -1.395414,
-      "DEA": -1.487951,
-      "MACD": 0.185073
-    },
-    {
       "ticker": "EXE",
       "market": "US",
       "sector": "Energy",
@@ -631,7 +410,7 @@
       "bars_ago": 2,
       "close": 87.45,
       "DIFF": -2.42842,
-      "DEA": -2.200764,
+      "DEA": -2.200763,
       "MACD": -0.455313
     },
     {
@@ -661,6 +440,19 @@
       "MACD": -1.116405
     },
     {
+      "ticker": "GRBK",
+      "market": "US",
+      "sector": "Consumer Discretionary",
+      "industry": "Residential Construction",
+      "timeframe": "daily",
+      "signal_date": "2026-12-09",
+      "bars_ago": 2,
+      "close": 55.6,
+      "DIFF": -2.004589,
+      "DEA": -1.74136,
+      "MACD": -0.526459
+    },
+    {
       "ticker": "KBH",
       "market": "US",
       "sector": "Consumer Discretionary",
@@ -674,17 +466,17 @@
       "MACD": 0.291545
     },
     {
-      "ticker": "LMAT",
+      "ticker": "KRMN",
       "market": "US",
-      "sector": "Health Care",
-      "industry": "Medical Instruments & Supplies",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
       "timeframe": "daily",
-      "signal_date": "2026-12-07",
+      "signal_date": "2026-12-09",
       "bars_ago": 2,
-      "close": 73.31,
-      "DIFF": -1.985372,
-      "DEA": -1.863262,
-      "MACD": -0.24422
+      "close": 34.08,
+      "DIFF": -1.425045,
+      "DEA": -1.505704,
+      "MACD": 0.161318
     },
     {
       "ticker": "LZB",
@@ -713,6 +505,19 @@
       "MACD": -1.00153
     },
     {
+      "ticker": "MMI",
+      "market": "US",
+      "sector": "Real Estate",
+      "industry": "Real Estate Services",
+      "timeframe": "daily",
+      "signal_date": "2026-12-09",
+      "bars_ago": 2,
+      "close": 22.61,
+      "DIFF": -1.155573,
+      "DEA": -1.162675,
+      "MACD": 0.014204
+    },
+    {
       "ticker": "MOS",
       "market": "US",
       "sector": "Materials",
@@ -726,17 +531,30 @@
       "MACD": -0.073931
     },
     {
-      "ticker": "MUR",
+      "ticker": "NKE",
       "market": "US",
-      "sector": "Energy",
-      "industry": "Oil & Gas E&P",
+      "sector": "Consumer Discretionary",
+      "industry": "Footwear & Accessories",
       "timeframe": "daily",
-      "signal_date": "2026-12-07",
+      "signal_date": "2026-12-09",
       "bars_ago": 2,
-      "close": 32.25,
-      "DIFF": -1.530981,
-      "DEA": -1.567623,
-      "MACD": 0.073284
+      "close": 35.25,
+      "DIFF": -0.540441,
+      "DEA": -0.476562,
+      "MACD": -0.127759
+    },
+    {
+      "ticker": "NXT",
+      "market": "US",
+      "sector": "Industrials",
+      "industry": "Solar",
+      "timeframe": "daily",
+      "signal_date": "2026-12-09",
+      "bars_ago": 2,
+      "close": 72.5,
+      "DIFF": -3.687506,
+      "DEA": -3.45525,
+      "MACD": -0.464513
     },
     {
       "ticker": "WSC",
