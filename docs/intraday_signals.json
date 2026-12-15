@@ -1,67 +1,23 @@
 {
-  "generated_at": "2026-12-15T14:31:38.632423+00:00",
+  "generated_at": "2026-12-15T14:43:46.416840+00:00",
   "next_scan_at": "2026-12-15T15:00:00+00:00",
   "interval": "1h",
   "lookback_bars": 3,
   "stats": {
     "total_scanned": 78,
-    "buy_signals": 13
+    "buy_signals": 8
   },
   "buy_signals": [
-    {
-      "ticker": "SPY",
-      "group": "ETF",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-15 14:30 UTC",
-      "bars_ago": 0,
-      "close": 701.51,
-      "DIFF": -4.611439,
-      "DEA": -4.514236,
-      "MACD": -0.194406
-    },
     {
       "ticker": "QQQ",
       "group": "ETF",
       "timeframe": "1h",
       "signal_ts": "2026-12-15 14:30 UTC",
       "bars_ago": 0,
-      "close": 638.97,
-      "DIFF": -2.534019,
-      "DEA": -2.451645,
-      "MACD": -0.164749
-    },
-    {
-      "ticker": "XLK",
-      "group": "ETF",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-15 14:30 UTC",
-      "bars_ago": 0,
-      "close": 154.96,
-      "DIFF": -1.010587,
-      "DEA": -0.927104,
-      "MACD": -0.166966
-    },
-    {
-      "ticker": "GFS",
-      "group": "Semi",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-15 14:30 UTC",
-      "bars_ago": 0,
-      "close": 36.7,
-      "DIFF": -0.329426,
-      "DEA": -0.306569,
-      "MACD": -0.045714
-    },
-    {
-      "ticker": "AEVA",
-      "group": "Semi",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-15 14:30 UTC",
-      "bars_ago": 0,
-      "close": 9.07,
-      "DIFF": -0.201268,
-      "DEA": -0.195517,
-      "MACD": -0.011502
+      "close": 636.765,
+      "DIFF": -2.709913,
+      "DEA": -2.486824,
+      "MACD": -0.446179
     },
     {
       "ticker": "AMBA",
@@ -69,10 +25,10 @@
       "timeframe": "1h",
       "signal_ts": "2026-12-15 14:30 UTC",
       "bars_ago": 0,
-      "close": 30.868,
-      "DIFF": -0.58649,
-      "DEA": -0.632517,
-      "MACD": 0.092054
+      "close": 31.57,
+      "DIFF": -0.53049,
+      "DEA": -0.621317,
+      "MACD": 0.181654
     },
     {
       "ticker": "INTC",
@@ -80,21 +36,10 @@
       "timeframe": "1h",
       "signal_ts": "2026-12-15 14:30 UTC",
       "bars_ago": 0,
-      "close": 53.1651,
-      "DIFF": -0.807749,
-      "DEA": -0.726504,
-      "MACD": -0.162492
-    },
-    {
-      "ticker": "POET",
-      "group": "光",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-15 14:30 UTC",
-      "bars_ago": 0,
-      "close": 3.83,
-      "DIFF": -0.054371,
-      "DEA": -0.054401,
-      "MACD": 6.1e-05
+      "close": 52.7156,
+      "DIFF": -0.843607,
+      "DEA": -0.733675,
+      "MACD": -0.219864
     },
     {
       "ticker": "OCS",
@@ -102,21 +47,10 @@
       "timeframe": "1h",
       "signal_ts": "2026-12-15 14:30 UTC",
       "bars_ago": 0,
-      "close": 7.99,
-      "DIFF": -0.158175,
-      "DEA": -0.153907,
-      "MACD": -0.008536
-    },
-    {
-      "ticker": "OCC",
-      "group": "光",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-15 14:30 UTC",
-      "bars_ago": 0,
-      "close": 7.7699,
-      "DIFF": -0.139638,
-      "DEA": -0.151406,
-      "MACD": 0.023535
+      "close": 8.06,
+      "DIFF": -0.15259,
+      "DEA": -0.15279,
+      "MACD": 0.000399
     },
     {
       "ticker": "MSFT",
@@ -124,10 +58,10 @@
       "timeframe": "1h",
       "signal_ts": "2026-12-15 14:30 UTC",
       "bars_ago": 0,
-      "close": 434.18,
-      "DIFF": -6.469657,
-      "DEA": -6.328149,
-      "MACD": -0.283017
+      "close": 434.4878,
+      "DIFF": -6.445106,
+      "DEA": -6.323239,
+      "MACD": -0.243735
     },
     {
       "ticker": "INOD",
@@ -139,6 +73,17 @@
       "DIFF": -0.399363,
       "DEA": -0.426046,
       "MACD": 0.053367
+    },
+    {
+      "ticker": "POET",
+      "group": "光",
+      "timeframe": "1h",
+      "signal_ts": "2026-12-14 19:30 UTC",
+      "bars_ago": 2,
+      "close": 3.795,
+      "DIFF": -0.055815,
+      "DEA": -0.052934,
+      "MACD": -0.005762
     },
     {
       "ticker": "IREN",
