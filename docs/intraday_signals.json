@@ -1,67 +1,11 @@
 {
-  "generated_at": "2026-12-15T15:00:29.258667+00:00",
-  "next_scan_at": "2026-12-15T16:00:00+00:00",
+  "generated_at": "2026-12-17T18:31:19.648533+00:00",
+  "next_scan_at": "2026-12-17T19:00:00+00:00",
   "interval": "1h",
   "lookback_bars": 3,
   "stats": {
     "total_scanned": 78,
-    "buy_signals": 5
+    "buy_signals": 0
   },
-  "buy_signals": [
-    {
-      "ticker": "AMBA",
-      "group": "Semi",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-15 14:30 UTC",
-      "bars_ago": 0,
-      "close": 31.3,
-      "DIFF": -0.552029,
-      "DEA": -0.625625,
-      "MACD": 0.147192
-    },
-    {
-      "ticker": "MSFT",
-      "group": "MEGA7",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-15 14:30 UTC",
-      "bars_ago": 0,
-      "close": 431.46,
-      "DIFF": -6.686638,
-      "DEA": -6.371545,
-      "MACD": -0.630185
-    },
-    {
-      "ticker": "INOD",
-      "group": "Semi",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-14 19:30 UTC",
-      "bars_ago": 2,
-      "close": 29.26,
-      "DIFF": -0.399363,
-      "DEA": -0.426046,
-      "MACD": 0.053367
-    },
-    {
-      "ticker": "POET",
-      "group": "光",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-14 19:30 UTC",
-      "bars_ago": 2,
-      "close": 3.795,
-      "DIFF": -0.055815,
-      "DEA": -0.052934,
-      "MACD": -0.005762
-    },
-    {
-      "ticker": "IREN",
-      "group": "数据中心",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-14 19:30 UTC",
-      "bars_ago": 2,
-      "close": 11.583,
-      "DIFF": -0.618112,
-      "DEA": -0.525355,
-      "MACD": -0.185513
-    }
-  ]
+  "buy_signals": []
 }
