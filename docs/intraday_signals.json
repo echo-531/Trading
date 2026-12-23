@@ -1,23 +1,11 @@
 {
-  "generated_at": "2026-12-23T20:04:52.254666+00:00",
+  "generated_at": "2026-12-23T20:30:31.753411+00:00",
   "next_scan_at": "2026-12-23T21:00:00+00:00",
   "interval": "1h",
   "lookback_bars": 3,
   "stats": {
     "total_scanned": 78,
-    "buy_signals": 1
+    "buy_signals": 0
   },
-  "buy_signals": [
-    {
-      "ticker": "AMKR",
-      "group": "Semi",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-23 17:30 UTC",
-      "bars_ago": 2,
-      "close": 30.21,
-      "DIFF": -0.546787,
-      "DEA": -0.430961,
-      "MACD": -0.231652
-    }
-  ]
+  "buy_signals": []
 }
