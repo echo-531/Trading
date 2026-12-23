@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T09:05:13.400477+00:00",
+  "generated_at": "2026-12-23T10:43:04.647617+00:00",
   "lookback": {
     "1d": 3,
     "1wk": 3,
     "1mo": 2
   },
   "stats": {
-    "total_scanned": 1502,
+    "total_scanned": 1504,
     "buy_signals": 137
   },
   "buy_signals": [
@@ -18,10 +18,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-12-21",
       "bars_ago": 0,
-      "close": 144.15,
-      "DIFF": -6.3918,
-      "DEA": -6.364838,
-      "MACD": -0.053924
+      "close": 143.01,
+      "DIFF": -6.48274,
+      "DEA": -6.383026,
+      "MACD": -0.199428
     },
     {
       "ticker": "BL",
@@ -31,10 +31,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-12-21",
       "bars_ago": 0,
-      "close": 26.35,
-      "DIFF": -1.852965,
-      "DEA": -1.751116,
-      "MACD": -0.203699
+      "close": 26.66,
+      "DIFF": -1.828236,
+      "DEA": -1.74617,
+      "MACD": -0.164132
     },
     {
       "ticker": "CRC",
@@ -76,17 +76,17 @@
       "MACD": -0.369287
     },
     {
-      "ticker": "ENPH",
+      "ticker": "EXE",
       "market": "US",
-      "sector": "Information Technology",
-      "industry": "Solar",
+      "sector": "Energy",
+      "industry": "Oil & Gas E&P",
       "timeframe": "weekly",
       "signal_date": "2026-12-21",
       "bars_ago": 0,
-      "close": 21.87,
-      "DIFF": -5.266456,
-      "DEA": -4.594996,
-      "MACD": -1.342919
+      "close": 85.89,
+      "DIFF": -2.706261,
+      "DEA": -2.525979,
+      "MACD": -0.360564
     },
     {
       "ticker": "EXPE",
@@ -128,6 +128,19 @@
       "MACD": -0.391215
     },
     {
+      "ticker": "GGG",
+      "market": "US",
+      "sector": "Industrials",
+      "industry": "Specialty Industrial Machinery",
+      "timeframe": "weekly",
+      "signal_date": "2026-12-21",
+      "bars_ago": 0,
+      "close": 70.08,
+      "DIFF": -2.421315,
+      "DEA": -2.206745,
+      "MACD": -0.42914
+    },
+    {
       "ticker": "GTY",
       "market": "US",
       "sector": "Real Estate",
@@ -148,10 +161,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-12-21",
       "bars_ago": 0,
-      "close": 75.05,
-      "DIFF": -7.648875,
-      "DEA": -4.659103,
-      "MACD": -5.979542
+      "close": 75.31,
+      "DIFF": -7.628134,
+      "DEA": -4.654955,
+      "MACD": -5.946358
     },
     {
       "ticker": "KNX",
@@ -174,10 +187,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-12-21",
       "bars_ago": 0,
-      "close": 40.16,
-      "DIFF": -2.752554,
-      "DEA": -2.592915,
-      "MACD": -0.319279
+      "close": 40.71,
+      "DIFF": -2.70868,
+      "DEA": -2.58414,
+      "MACD": -0.24908
     },
     {
       "ticker": "MDU",
@@ -200,10 +213,10 @@
       "timeframe": "monthly",
       "signal_date": "2026-12-01",
       "bars_ago": 0,
-      "close": 21.98,
-      "DIFF": -2.321942,
-      "DEA": -2.07132,
-      "MACD": -0.501243
+      "close": 21.76,
+      "DIFF": -2.339492,
+      "DEA": -2.07483,
+      "MACD": -0.529323
     },
     {
       "ticker": "ORI",
@@ -271,17 +284,17 @@
       "MACD": 0.02378
     },
     {
-      "ticker": "TNDM",
+      "ticker": "SFM",
       "market": "US",
-      "sector": "Health Care",
-      "industry": "Medical Devices",
+      "sector": "Consumer Staples",
+      "industry": "Grocery Stores",
       "timeframe": "weekly",
       "signal_date": "2026-12-21",
       "bars_ago": 0,
-      "close": 16.86,
-      "DIFF": -0.510136,
-      "DEA": -0.355438,
-      "MACD": -0.309396
+      "close": 48.67,
+      "DIFF": -8.567365,
+      "DEA": -7.725028,
+      "MACD": -1.684674
     },
     {
       "ticker": "VNOM",
@@ -295,32 +308,6 @@
       "DIFF": -0.909462,
       "DEA": -0.648979,
       "MACD": -0.520967
-    },
-    {
-      "ticker": "WHR",
-      "market": "US",
-      "sector": "Consumer Discretionary",
-      "industry": "Furnishings, Fixtures & Appliances",
-      "timeframe": "weekly",
-      "signal_date": "2026-12-21",
-      "bars_ago": 0,
-      "close": 22.23,
-      "DIFF": -6.174842,
-      "DEA": -6.220192,
-      "MACD": 0.090701
-    },
-    {
-      "ticker": "WLY",
-      "market": "US",
-      "sector": "Communication",
-      "industry": "Publishing",
-      "timeframe": "daily",
-      "signal_date": "2026-12-21",
-      "bars_ago": 0,
-      "close": 46.18,
-      "DIFF": -0.885549,
-      "DEA": -0.798975,
-      "MACD": -0.173148
     },
     {
       "ticker": "XYL",
@@ -343,10 +330,10 @@
       "timeframe": "weekly",
       "signal_date": "2026-12-21",
       "bars_ago": 0,
-      "close": 96.11,
-      "DIFF": -5.370144,
-      "DEA": -5.443134,
-      "MACD": 0.145981
+      "close": 96.74,
+      "DIFF": -5.319888,
+      "DEA": -5.433083,
+      "MACD": 0.226391
     },
     {
       "ticker": "AMP",
@@ -396,7 +383,7 @@
       "signal_date": "2026-12-14",
       "bars_ago": 1,
       "close": 273.67,
-      "DIFF": -8.271528,
+      "DIFF": -8.271527,
       "DEA": -7.895778,
       "MACD": -0.751498
     },
@@ -895,6 +882,19 @@
       "MACD": -0.973216
     },
     {
+      "ticker": "WLY",
+      "market": "US",
+      "sector": "Communication",
+      "industry": "Publishing",
+      "timeframe": "daily",
+      "signal_date": "2026-12-21",
+      "bars_ago": 1,
+      "close": 46.18,
+      "DIFF": -0.885549,
+      "DEA": -0.798975,
+      "MACD": -0.173148
+    },
+    {
       "ticker": "WSC",
       "market": "US",
       "sector": "Industrials",
@@ -1230,7 +1230,7 @@
       "close": 275.29,
       "DIFF": -7.422862,
       "DEA": -7.299636,
-      "MACD": -0.246453
+      "MACD": -0.246454
     },
     {
       "ticker": "GOOGL",
