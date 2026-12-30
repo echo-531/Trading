@@ -1,11 +1,100 @@
 {
-  "generated_at": "2026-12-30T20:20:11.021548+00:00",
+  "generated_at": "2026-12-30T20:35:07.728912+00:00",
   "next_scan_at": "2026-12-30T21:00:00+00:00",
   "interval": "1h",
   "lookback_bars": 3,
   "stats": {
     "total_scanned": 78,
-    "buy_signals": 0
+    "buy_signals": 8
   },
-  "buy_signals": []
+  "buy_signals": [
+    {
+      "ticker": "LITE",
+      "group": "光",
+      "timeframe": "1h",
+      "signal_ts": "2026-12-30 20:30 UTC",
+      "bars_ago": 0,
+      "close": 620.38,
+      "DIFF": -4.784883,
+      "DEA": -4.823326,
+      "MACD": 0.076886
+    },
+    {
+      "ticker": "AAOI",
+      "group": "光",
+      "timeframe": "1h",
+      "signal_ts": "2026-12-30 20:30 UTC",
+      "bars_ago": 0,
+      "close": 30.034,
+      "DIFF": -0.646177,
+      "DEA": -0.585032,
+      "MACD": -0.12229
+    },
+    {
+      "ticker": "CIEN",
+      "group": "光",
+      "timeframe": "1h",
+      "signal_ts": "2026-12-30 20:30 UTC",
+      "bars_ago": 0,
+      "close": 260.64,
+      "DIFF": -3.102613,
+      "DEA": -3.133804,
+      "MACD": 0.062382
+    },
+    {
+      "ticker": "MRVL",
+      "group": "存储",
+      "timeframe": "1h",
+      "signal_ts": "2026-12-30 20:30 UTC",
+      "bars_ago": 0,
+      "close": 158.07,
+      "DIFF": -1.141357,
+      "DEA": -1.108976,
+      "MACD": -0.064763
+    },
+    {
+      "ticker": "VRT",
+      "group": "电力",
+      "timeframe": "1h",
+      "signal_ts": "2026-12-30 20:30 UTC",
+      "bars_ago": 0,
+      "close": 180.31,
+      "DIFF": -1.600788,
+      "DEA": -1.165631,
+      "MACD": -0.870314
+    },
+    {
+      "ticker": "COHR",
+      "group": "光",
+      "timeframe": "1h",
+      "signal_ts": "2026-12-30 19:30 UTC",
+      "bars_ago": 1,
+      "close": 244.38,
+      "DIFF": -3.842583,
+      "DEA": -3.702346,
+      "MACD": -0.280473
+    },
+    {
+      "ticker": "FORM",
+      "group": "光",
+      "timeframe": "1h",
+      "signal_ts": "2026-12-30 19:30 UTC",
+      "bars_ago": 1,
+      "close": 70.8,
+      "DIFF": -1.239758,
+      "DEA": -1.246692,
+      "MACD": 0.013868
+    },
+    {
+      "ticker": "BKSY",
+      "group": "太空",
+      "timeframe": "1h",
+      "signal_ts": "2026-12-30 19:30 UTC",
+      "bars_ago": 1,
+      "close": 16.72,
+      "DIFF": -0.292895,
+      "DEA": -0.265143,
+      "MACD": -0.055505
+    }
+  ]
 }
