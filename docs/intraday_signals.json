@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T20:35:07.728912+00:00",
+  "generated_at": "2026-12-30T20:50:52.493285+00:00",
   "next_scan_at": "2026-12-30T21:00:00+00:00",
   "interval": "1h",
   "lookback_bars": 3,
   "stats": {
     "total_scanned": 78,
-    "buy_signals": 8
+    "buy_signals": 7
   },
   "buy_signals": [
     {
@@ -14,10 +14,10 @@
       "timeframe": "1h",
       "signal_ts": "2026-12-30 20:30 UTC",
       "bars_ago": 0,
-      "close": 620.38,
-      "DIFF": -4.784883,
-      "DEA": -4.823326,
-      "MACD": 0.076886
+      "close": 618.7701,
+      "DIFF": -4.91331,
+      "DEA": -4.849012,
+      "MACD": -0.128597
     },
     {
       "ticker": "AAOI",
@@ -25,10 +25,10 @@
       "timeframe": "1h",
       "signal_ts": "2026-12-30 20:30 UTC",
       "bars_ago": 0,
-      "close": 30.034,
-      "DIFF": -0.646177,
-      "DEA": -0.585032,
-      "MACD": -0.12229
+      "close": 29.985,
+      "DIFF": -0.650086,
+      "DEA": -0.585814,
+      "MACD": -0.128544
     },
     {
       "ticker": "CIEN",
@@ -36,21 +36,10 @@
       "timeframe": "1h",
       "signal_ts": "2026-12-30 20:30 UTC",
       "bars_ago": 0,
-      "close": 260.64,
-      "DIFF": -3.102613,
-      "DEA": -3.133804,
-      "MACD": 0.062382
-    },
-    {
-      "ticker": "MRVL",
-      "group": "存储",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-30 20:30 UTC",
-      "bars_ago": 0,
-      "close": 158.07,
-      "DIFF": -1.141357,
-      "DEA": -1.108976,
-      "MACD": -0.064763
+      "close": 260.25,
+      "DIFF": -3.133725,
+      "DEA": -3.140026,
+      "MACD": 0.012602
     },
     {
       "ticker": "VRT",
@@ -58,10 +47,10 @@
       "timeframe": "1h",
       "signal_ts": "2026-12-30 20:30 UTC",
       "bars_ago": 0,
-      "close": 180.31,
-      "DIFF": -1.600788,
-      "DEA": -1.165631,
-      "MACD": -0.870314
+      "close": 180.415,
+      "DIFF": -1.592412,
+      "DEA": -1.163956,
+      "MACD": -0.856913
     },
     {
       "ticker": "COHR",
