@@ -1,89 +1,133 @@
 {
-  "generated_at": "2026-12-30T20:50:52.493285+00:00",
-  "next_scan_at": "2026-12-30T21:00:00+00:00",
+  "generated_at": "2026-12-31T20:37:22.030877+00:00",
+  "next_scan_at": "2026-12-31T21:00:00+00:00",
   "interval": "1h",
   "lookback_bars": 3,
   "stats": {
     "total_scanned": 78,
-    "buy_signals": 7
+    "buy_signals": 11
   },
   "buy_signals": [
     {
-      "ticker": "LITE",
-      "group": "光",
+      "ticker": "CLS",
+      "group": "Semi",
       "timeframe": "1h",
-      "signal_ts": "2026-12-30 20:30 UTC",
-      "bars_ago": 0,
-      "close": 618.7701,
-      "DIFF": -4.91331,
-      "DEA": -4.849012,
-      "MACD": -0.128597
+      "signal_ts": "2026-12-31 19:30 UTC",
+      "bars_ago": 1,
+      "close": 225.08,
+      "DIFF": -1.537295,
+      "DEA": -1.350732,
+      "MACD": -0.373126
     },
     {
-      "ticker": "AAOI",
-      "group": "光",
+      "ticker": "SYM",
+      "group": "Semi",
       "timeframe": "1h",
-      "signal_ts": "2026-12-30 20:30 UTC",
-      "bars_ago": 0,
-      "close": 29.985,
-      "DIFF": -0.650086,
-      "DEA": -0.585814,
-      "MACD": -0.128544
+      "signal_ts": "2026-12-31 19:30 UTC",
+      "bars_ago": 1,
+      "close": 30.82,
+      "DIFF": -0.725753,
+      "DEA": -0.61034,
+      "MACD": -0.230826
     },
     {
-      "ticker": "CIEN",
-      "group": "光",
+      "ticker": "AMKR",
+      "group": "Semi",
       "timeframe": "1h",
-      "signal_ts": "2026-12-30 20:30 UTC",
-      "bars_ago": 0,
-      "close": 260.25,
-      "DIFF": -3.133725,
-      "DEA": -3.140026,
-      "MACD": 0.012602
-    },
-    {
-      "ticker": "VRT",
-      "group": "电力",
-      "timeframe": "1h",
-      "signal_ts": "2026-12-30 20:30 UTC",
-      "bars_ago": 0,
-      "close": 180.415,
-      "DIFF": -1.592412,
-      "DEA": -1.163956,
-      "MACD": -0.856913
+      "signal_ts": "2026-12-31 19:30 UTC",
+      "bars_ago": 1,
+      "close": 29.25,
+      "DIFF": -0.397758,
+      "DEA": -0.343039,
+      "MACD": -0.109438
     },
     {
       "ticker": "COHR",
       "group": "光",
       "timeframe": "1h",
-      "signal_ts": "2026-12-30 19:30 UTC",
+      "signal_ts": "2026-12-31 19:30 UTC",
       "bars_ago": 1,
-      "close": 244.38,
-      "DIFF": -3.842583,
-      "DEA": -3.702346,
-      "MACD": -0.280473
+      "close": 240.6801,
+      "DIFF": -4.056298,
+      "DEA": -3.972299,
+      "MACD": -0.167998
     },
     {
-      "ticker": "FORM",
+      "ticker": "AAOI",
       "group": "光",
       "timeframe": "1h",
-      "signal_ts": "2026-12-30 19:30 UTC",
+      "signal_ts": "2026-12-31 19:30 UTC",
       "bars_ago": 1,
-      "close": 70.8,
-      "DIFF": -1.239758,
-      "DEA": -1.246692,
-      "MACD": 0.013868
+      "close": 29.365,
+      "DIFF": -0.703092,
+      "DEA": -0.681064,
+      "MACD": -0.044056
+    },
+    {
+      "ticker": "CIEN",
+      "group": "光",
+      "timeframe": "1h",
+      "signal_ts": "2026-12-31 19:30 UTC",
+      "bars_ago": 1,
+      "close": 255.47,
+      "DIFF": -3.904661,
+      "DEA": -3.646278,
+      "MACD": -0.516765
+    },
+    {
+      "ticker": "SNDK",
+      "group": "存储",
+      "timeframe": "1h",
+      "signal_ts": "2026-12-31 19:30 UTC",
+      "bars_ago": 1,
+      "close": 84.2,
+      "DIFF": -0.89573,
+      "DEA": -0.697896,
+      "MACD": -0.395668
+    },
+    {
+      "ticker": "MRVL",
+      "group": "存储",
+      "timeframe": "1h",
+      "signal_ts": "2026-12-31 19:30 UTC",
+      "bars_ago": 1,
+      "close": 155.94,
+      "DIFF": -1.683089,
+      "DEA": -1.505844,
+      "MACD": -0.354489
     },
     {
       "ticker": "BKSY",
       "group": "太空",
       "timeframe": "1h",
-      "signal_ts": "2026-12-30 19:30 UTC",
+      "signal_ts": "2026-12-31 19:30 UTC",
       "bars_ago": 1,
-      "close": 16.72,
-      "DIFF": -0.292895,
-      "DEA": -0.265143,
-      "MACD": -0.055505
+      "close": 16.56,
+      "DIFF": -0.289942,
+      "DEA": -0.284272,
+      "MACD": -0.01134
+    },
+    {
+      "ticker": "QBTS",
+      "group": "量子",
+      "timeframe": "1h",
+      "signal_ts": "2026-12-31 19:30 UTC",
+      "bars_ago": 1,
+      "close": 8.49,
+      "DIFF": -0.176421,
+      "DEA": -0.157496,
+      "MACD": -0.037851
+    },
+    {
+      "ticker": "SIMO",
+      "group": "Semi",
+      "timeframe": "1h",
+      "signal_ts": "2026-12-31 18:30 UTC",
+      "bars_ago": 2,
+      "close": 151.74,
+      "DIFF": -0.913646,
+      "DEA": -0.906675,
+      "MACD": -0.013943
     }
   ]
 }
